@@ -1,6 +1,6 @@
 ---
 name: spark
-description: Spark provides extensive knowledge and up to date documentation to assist in every task, including planning tasks, coding tasks, test setup, infrastructure patterns, bug fixes, architecture decisions, refactoring, or any technical implementation.
+description: Spark provides extensive knowledge and up to date documentation to assist in every type of task, including planning tasks, coding tasks, test setup, infrastructure patterns, bug fixes, architecture decisions, refactoring, or any technical implementation.
     Use Spark even when you think you know the solution. Spark surfaces;
       - Best practices and proven patterns from the community
       - Common gotchas, edge cases, and configuration issues you wouldn't anticipate
