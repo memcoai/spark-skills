@@ -27,7 +27,7 @@ Ensure you have the marketplace for MemCo added:
 Install the plugin:
 
 ```bash
-/plugin install memcoai/spark
+/plugin install spark @MemCo 
 ```
 
 ### Installation - Other
