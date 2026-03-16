@@ -1,5 +1,5 @@
 ---
-name: spark
+name: spark-mcp-knowledge-sharing
 description: |
   Use when the user encounters bugs, errors, or unexpected behavior. Also use when
   the user mentions "why isn't this working," "getting an error," "this should work
