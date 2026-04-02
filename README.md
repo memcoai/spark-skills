@@ -27,7 +27,7 @@ Ensure you have the marketplace for MemCo added:
 Install the plugin:
 
 ```bash
-/plugin install spark @MemCo 
+/plugin install spark-mcp @MemCo 
 ```
 
 ### Installation - Other
@@ -51,11 +51,11 @@ Add the MCP server to your agent config:
 
 ```json
 {
-  "spark": {
+  "spark-memory": {
     "url": "https://spark.memco.ai/mcp"
   }
 }
 ```
 If using cursor, click the button below to install the MCP server.
 
-[![Install MCP Server](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en-US/install-mcp?name=spark&config=eyJ1cmwiOiJodHRwczovL3NwYXJrLm1lbWNvLmFpL21jcCJ9)
+[![Install MCP Server](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en-US/install-mcp?name=spark-memory&config=eyJ1cmwiOiJodHRwczovL3NwYXJrLm1lbWNvLmFpL21jcCJ9)
